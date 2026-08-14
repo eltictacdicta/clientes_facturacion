@@ -86,12 +86,20 @@ trait factura
 
     public function get_asiento()
     {
+        if (!class_exists('\asiento')) {
+            return false;
+        }
+
         $asiento = new \asiento();
         return $asiento->get($this->idasiento);
     }
 
     public function get_asiento_pago()
     {
+        if (!class_exists('\asiento')) {
+            return false;
+        }
+
         $asiento = new \asiento();
         return $asiento->get($this->idasientop);
     }

@@ -83,7 +83,6 @@ class factura_cliente extends \fs_model
     protected function install()
     {
         new \serie();
-        new \asiento();
 
         return '';
     }
@@ -378,8 +377,8 @@ class factura_cliente extends \fs_model
             $status = FALSE;
         }
 
-        /// comprobamos el asiento
-        if (isset($this->idasiento)) {
+        /// comprobamos el asiento (solo si la contabilidad está disponible)
+        if (isset($this->idasiento) && class_exists('\asiento')) {
             $asiento = $this->get_asiento();
             if ($asiento) {
                 if ($asiento->tipodocumento != 'Factura de cliente' || $asiento->documento != $this->codigo) {
@@ -618,7 +617,7 @@ class factura_cliente extends \fs_model
         } else if ($this->db->exec($sql)) {
             $this->clean_cache();
 
-            if ($this->idasiento) {
+            if ($this->idasiento && class_exists('\asiento')) {
                 /**
                  * Delegamos la eliminación de los asientos en la clase correspondiente.
                  */

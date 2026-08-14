@@ -354,18 +354,6 @@
             ON DELETE RESTRICT ON UPDATE CASCADE</consulta>
     </restriccion>
     <restriccion>
-        <nombre>ca_facturascli_asiento2</nombre>
-        <consulta>FOREIGN KEY (idasiento)
-            REFERENCES co_asientos (idasiento)
-            ON DELETE SET NULL ON UPDATE CASCADE</consulta>
-    </restriccion>
-    <restriccion>
-        <nombre>ca_facturascli_asientop</nombre>
-        <consulta>FOREIGN KEY (idasientop)
-            REFERENCES co_asientos (idasiento)
-            ON DELETE SET NULL ON UPDATE CASCADE</consulta>
-    </restriccion>
-    <restriccion>
         <nombre>uniq_codigo_facturascli</nombre>
         <consulta>UNIQUE (codigo)</consulta>
     </restriccion>
