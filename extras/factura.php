@@ -18,11 +18,13 @@
  */
 
 /**
- * Description of factura
+ * Description of factura_clientes (renamed from 'factura' to avoid the
+ * duplicate-symbol collision with facturacion_base's trait of the same
+ * name when both plugins are loaded in the same process).
  *
  * @author carlos
  */
-trait factura
+trait factura_clientes
 {
     /**
      * Clave primaria.

@@ -31,7 +31,7 @@ require_once __DIR__ . '/../../extras/documento_venta.php';
 class albaran_cliente extends \fs_model
 {
 
-    use \documento_venta;
+    use \documento_venta_clientes;
 
     /**
      * Clave primaria. Integer.

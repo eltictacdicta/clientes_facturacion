@@ -27,7 +27,7 @@ require_once 'plugins/clientes_facturacion/extras/documento_venta.php';
 class presupuesto_cliente extends \fs_model
 {
 
-    use \documento_venta;
+    use \documento_venta_clientes;
 
     /**
      * Clave primaria.

@@ -22,7 +22,7 @@
  *
  * @author carlos
  */
-trait documento_venta
+trait documento_venta_clientes
 {
 
     /**

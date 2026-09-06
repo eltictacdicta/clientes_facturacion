@@ -30,8 +30,8 @@ require_once __DIR__ . '/../../extras/factura.php';
 class factura_cliente extends \fs_model
 {
 
-    use \documento_venta;
-    use \factura;
+    use \documento_venta_clientes;
+    use \factura_clientes;
 
     /**
      * Fecha de vencimiento de la factura.

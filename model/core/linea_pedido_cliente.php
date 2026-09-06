@@ -29,7 +29,7 @@ require_once __DIR__ . '/../../extras/linea_documento_venta.php';
 class linea_pedido_cliente extends \fs_model
 {
 
-    use \linea_documento_venta;
+    use \linea_documento_venta_clientes;
 
     /**
      * ID de la linea relacionada en el presupuesto relacionado,
