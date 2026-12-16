@@ -614,7 +614,7 @@ class factura_cliente extends \fs_model
 
         if ($bloquear) {
             return FALSE;
-        } else if ($this->db->exec($sql)) {
+        } else if ($this->db->exec($sql, TRUE, [], TRUE)) { // dos sentencias: sin $batch se rechazan
             $this->clean_cache();
 
             if ($this->idasiento && class_exists('\asiento')) {
